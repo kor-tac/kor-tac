@@ -5,5 +5,9 @@ wip
 
 <img src="https://i.hizliresim.com/iobsdxjoi.jpg" alt="Screenshot_20261218_193513.jpg">
 <a href="https://ibb.co/fYMpHC2g"><img 
-                                    src="https://i.ibb.co/fYMpHC2g/9703f6b9f619d378105579ff3bee08f2.png" alt="9703f6b9f619d378105579ff3bee08f2" border="0"></a>
-
+    <p align="center">
+  <a href="https://ibb.co/fYMpHC2g">
+    <img src="https://ibb.co" alt="9703f6b9f619d378105579ff3bee08f2" />
+  </a>
+</p>
+                                
